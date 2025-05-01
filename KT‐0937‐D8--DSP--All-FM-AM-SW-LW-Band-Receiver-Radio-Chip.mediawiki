@@ -1,0 +1,5 @@
+Welcome to the kt0937-D8-BG5UBX wiki!
+KT-0937-D8 DSP is a all band radio revciever chip. which is the second generation chip improved from kt0915 etc. These Chip Series included KT0936MB9, KT0932 FM/AM chip. They have the same archietecture, and have some common operetion registers inside. Therefore , You could edit the gegister value for KT0936MB9 /Kt0932 refered from KT0937 datasheet,  or programming guide.
+As the top radios chip si4735 , or Si4732A10 , as they have SSB mode in SW band, those kind of chips supported those high performanced radios. And the Chip KT-0937-B8 is also a professionally designed for the high performance radio receiving DSP chip. 
+The lighted side for it , is that you could use mcu ,like ESP32 board to controll it, by send register values by IIC Bus, and then , for keep the silent Magnet-Electric Environment, you should make the mcu borad to light sleep, and the Chip will work well by the Potential Registor Scalor with 10K ohm, to select the needed channel. 
+Enjoy produce you special and high performance, with FM stereo receiver, continious SW all band receiver, the good DX Receiving Performance Chip. 
